@@ -18,4 +18,14 @@
     }
 </span>
 }
+} @else {
+@if(formUtils.isValidForm(form())) {
+<span class="form-text text-danger">
+    @if(customErrorMessage()) {
+    {{ customErrorMessage() }}
+    } @else {
+    {{ formUtils.getFormError(form()) }}
+    }
+</span>
+}
 }
