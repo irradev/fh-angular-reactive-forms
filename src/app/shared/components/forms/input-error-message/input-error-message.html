@@ -1,0 +1,21 @@
+@if(fieldName()) {
+@if(formUtils.isValidField(form(), fieldName()!)) {
+<span class="form-text text-danger">
+    @if(customErrorMessage()) {
+    {{ customErrorMessage() }}
+    } @else {
+    {{ formUtils.getFieldError(form(), fieldName()!) }}
+    }
+</span>
+}
+} @else if ( fieldArray && index() !== null && index() !== undefined) {
+@if(formUtils.isValidFieldInArray(fieldArray, index()!)) {
+<span class="form-text text-danger">
+    @if(customErrorMessage()) {
+    {{ customErrorMessage() }}
+    } @else {
+    {{ formUtils.getFieldErrorInArray(fieldArray, index()!) }}
+    }
+</span>
+}
+}

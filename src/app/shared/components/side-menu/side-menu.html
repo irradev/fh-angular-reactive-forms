@@ -1,0 +1,26 @@
+<h3 class="mt-2">Reactive</h3>
+<ul class="list-group">
+    @for (item of reactiveMenu; track $index) {
+    <li class="list-group-item">
+        <a [routerLink]="item.route" routerLinkActive="active">{{ item.title }}</a>
+    </li>
+    }
+</ul>
+
+<h3 class="mt-2">Auth</h3>
+<ul class="list-group">
+    @for (item of authMenu; track $index) {
+    <li class="list-group-item">
+        <a [routerLink]="item.route" routerLinkActive="active">{{ item.title }}</a>
+    </li>
+    }
+</ul>
+
+<h3 class="mt-2">Country</h3>
+<ul class="list-group">
+    @for (item of countryMenu; track $index) {
+    <li class="list-group-item">
+        <a [routerLink]="item.route" routerLinkActive="active">{{ item.title }}</a>
+    </li>
+    }
+</ul>
